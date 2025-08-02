@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "question": "[2023-問1(a-1)] ベクトル a=2i+3j+k, b=-i-j+2k, c=3i+j-2k のとき、(a×b)・c を計算せよ。",
+    "options": [
+      { "label": "a", "text": "14" },
+      { "label": "b", "text": "-14" },
+      { "label": "c", "text": "9i+17j+22k" },
+      { "label": "d", "text": "0" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 2,
+    "question": "[2023-問1(a-2)] ベクトル a=2i+3j+k, b=-i-j+2k, c=3i+j-2k のとき、(a×b)×c を計算せよ。",
+    "options": [
+      { "label": "a", "text": "14" },
+      { "label": "b", "text": "9i+17j+22k" },
+      { "label": "c", "text": "-9i-17j-22k" },
+      { "label": "d", "text": "7i-5j+k" }
+    ],
+    "answer": "b",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "question": "[2023-問1(b-3)] dv/dt = Acos(ωt)+Bsin(ωt) を積分し v(0)=v₀ の条件で v(t) を求めよ。",
+    "options": [
+      { "label": "a", "text": "v₀ + A(sin(ωt)/ω) + B((1-cos(ωt))/ω)" },
+      { "label": "b", "text": "A(sin(ωt)/ω) - B(cos(ωt)/ω)" },
+      { "label": "c", "text": "v₀ + A(sin(ωt)/ω) - B((1-cos(ωt))/ω)" },
+      { "label": "d", "text": "v₀ + Asin(ωt) + B(1-cos(ωt))" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 4,
+    "question": "[2023-問1(b-4)] 問1(b-3)のv(t)を積分し x(0)=0 の条件で x(t) を求めよ。",
+    "options": [
+      { "label": "a", "text": "(v₀+B/ω)t + A((1-cos(ωt))/ω²) - B(sin(ωt)/ω²)" },
+      { "label": "b", "text": "v₀t + A((1-cos(ωt))/ω²) - B(sin(ωt)/ω²)" },
+      { "label": "c", "text": "(v₀+B/ω)t - A((1-cos(ωt))/ω²) + B(sin(ωt)/ω²)" },
+      { "label": "d", "text": "v₀t" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 5,
+    "question": "[2023-問1(c-5)] F=xi+yj, F=|F|≠0 のとき、∇F を計算せよ。",
+    "options": [
+      { "label": "a", "text": "(xi+yj)/√(x²+y²)" },
+      { "label": "b", "text": "xi+yj" },
+      { "label": "c", "text": "i+j" },
+      { "label": "d", "text": "0" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 6,
+    "question": "[2023-問1(c-6)] F=xi+yj, F=|F|≠0 のとき、∇(1/F) を計算せよ。",
+    "options": [
+      { "label": "a", "text": "-(xi+yj)/(x²+y²)^(3/2)" },
+      { "label": "b", "text": "(xi+yj)/(x²+y²)^(3/2)" },
+      { "label": "c", "text": "-(xi+yj)/(x²+y²)" },
+      { "label": "d", "text": "1/F" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 7,
+    "question": "[2023-問1(c-7)] F=xi+yj, F=|F|≠0 のとき、∇・(F/F²) を計算せよ。",
+    "options": [
+      { "label": "a", "text": "0" },
+      { "label": "b", "text": "1" },
+      { "label": "c", "text": "2/F²" },
+      { "label": "d", "text": "-2/F²" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 8,
+    "question": "[2023-問1(c-8)] F=xi+yj, F=|F|≠0 のとき、∇×(F/F²) を計算せよ。",
+    "options": [
+      { "label": "a", "text": "0" },
+      { "label": "b", "text": "k" },
+      { "label": "c", "text": "1" },
+      { "label": "d", "text": "-2k/F⁴" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 9,
+    "question": "[2023-問3] 経路 C: r=cos(u)i+sin(u)j, 0≦u≦π/4 に沿って A=(4x³-3x)i+(-4y³+3y)j の線積分を計算せよ。",
+    "options": [
+      { "label": "a", "text": "1/2" },
+      { "label": "b", "text": "1" },
+      { "label": "c", "text": "0" },
+      { "label": "d", "text": "-1/2" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 10,
+    "question": "[2023-問4] 平面 S: x+y+z=1 (x,y,z≧0) 上の A=xⁿi+yⁿj+zⁿk の面積分 ∬[S]A・dS を計算せよ。",
+    "options": [
+      { "label": "a", "text": "3/((n+1)(n+2))" },
+      { "label": "b", "text": "1/((n+1)(n+2))" },
+      { "label": "c", "text": "2/((n+1)(n+2))" },
+      { "label": "d", "text": "3/(n+1)" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 11,
+    "question": "[2024-問1(a-1)] A=i+k, B=j+k のとき、(3A+B)・(-A+2B) を計算せよ。",
+    "options": [
+      { "label": "a", "text": "3" },
+      { "label": "b", "text": "7" },
+      { "label": "c", "text": "-3" },
+      { "label": "d", "text": "0" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "question": "[2024-問1(a-2)] A=i+k, B=j+k のとき、(3A+B)×(-A+2B) を計算せよ。",
+    "options": [
+      { "label": "a", "text": "3" },
+      { "label": "b", "text": "-7i-7j+7k" },
+      { "label": "c", "text": "7i+7j-7k" },
+      { "label": "d", "text": "0" }
+    ],
+    "answer": "b",
+    "explanation": ""
+  },
+  {
+    "id": 13,
+    "question": "[2024-問1(b-3)] X=Acos(ωt)+Bsin(ωt) のとき、d²X/dt² をXを用いて表せ。",
+    "options": [
+      { "label": "a", "text": "-ω²X" },
+      { "label": "b", "text": "ω²X" },
+      { "label": "c", "text": "-ωX" },
+      { "label": "d", "text": "X" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "question": "[2024-問1(b-4)] T=2π/ω のとき、(1/T)∫[0→T]|Acos(ωt)+Bsin(ωt)|²dt を計算せよ。",
+    "options": [
+      { "label": "a", "text": "A・B" },
+      { "label": "b", "text": "|A|²+|B|²" },
+      { "label": "c", "text": "(|A|²+|B|²)/2" },
+      { "label": "d", "text": "0" }
+    ],
+    "answer": "c",
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "question": "[2024-問1(c-5)] ρ=√(x²+y²)≠0 のとき、∇・((xi+yj)/ρ²) を計算せよ。",
+    "options": [
+      { "label": "a", "text": "0" },
+      { "label": "b", "text": "1" },
+      { "label": "c", "text": "1/ρ" },
+      { "label": "d", "text": "2/ρ²" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "question": "[2024-問2] アステロイド r=cos³θi+sin³θj の θ=0 から θ=π/2 までの弧長sを求めよ。",
+    "options": [
+      { "label": "a", "text": "1" },
+      { "label": "b", "text": "3/2" },
+      { "label": "c", "text": "3" },
+      { "label": "d", "text": "3/4" }
+    ],
+    "answer": "b",
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "question": "[2024-問4] 平面 S: x/a+y/b+z/c=1 上の A=(x/a)i+(y/b)j+(z/c)k の面積分 ∬[S]A・dS を求めよ。",
+    "options": [
+      { "label": "a", "text": "abc/6" },
+      { "label": "b", "text": "abc/3" },
+      { "label": "c", "text": "(ab+bc+ca)/6" },
+      { "label": "d", "text": "1" }
+    ],
+    "answer": "c",
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "question": "[2024-問5(2)] ストークスの定理を利用して線積分 ∮[C]r・dr を求めよ。ただし r=xi+yj+zk。",
+    "options": [
+      { "label": "a", "text": "0" },
+      { "label": "b", "text": "1" },
+      { "label": "c", "text": "3" },
+      { "label": "d", "text": "面積Sに等しい" }
+    ],
+    "answer": "a",
+    "explanation": ""
+  }
+]
